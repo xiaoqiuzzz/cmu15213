@@ -1,0 +1,1 @@
+leaq (%rax, %rdi), %rdi
